@@ -29,7 +29,6 @@ local plugins = {
 
 	require("plugins.mason"),
 	require("plugins.jdtls.jdtls"),
-	require("plugins.copilot-chat"),
 	require("plugins.dbee"),
 	require("plugins.indent-blankline"),
 	require("plugins.snacks"),
@@ -45,7 +44,6 @@ local plugins = {
 	require("plugins.render-markdown"),
 	require("plugins.modes"),
 	require("plugins.kulala"),
-	require("plugins.copilot"),
 	require("plugins.wezterm"),
 	require("plugins.winsep"),
 	require("plugins.nvim-window"),

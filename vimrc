@@ -13,8 +13,6 @@ set shiftwidth=2
 set expandtab
 set mouse=a
 
-set guifont=FiraCode\ Regular:h20
-
 let g:lazygit_floating_window_use_plenary = 1
 
 set updatetime=100

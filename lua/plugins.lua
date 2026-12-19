@@ -70,6 +70,7 @@ local plugins = {
 	require("plugins.atone"),
 	require("plugins.triforce"),
 	require("plugins.exercism"),
+	require("plugins.languages.kotlin"),
 	"joerdav/templ.vim",
 }
 

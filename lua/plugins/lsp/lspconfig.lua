@@ -63,6 +63,15 @@ vim.api.nvim_create_autocmd("BufEnter", {
 	end,
 })
 
+vim.api.nvim_create_autocmd("BufEnter", {
+	pattern = { "*.kt", "*.kts" },
+	once = true,
+	callback = function(_)
+		vim.lsp.enable("kotlin_lsp")
+		vim.lsp.config("kotlin_lsp", {})
+	end,
+})
+
 return {
 	lspconfig_lazy_config,
 	"RishabhRD/nvim-lsputils",

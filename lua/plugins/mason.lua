@@ -12,6 +12,7 @@ return {
 				"typescript-language-server",
 				"codebook",
 				"jdtls",
+				"kotlin-lsp",
 				"java-debug-adapter",
 				"terraform-ls",
 				"stylua",
